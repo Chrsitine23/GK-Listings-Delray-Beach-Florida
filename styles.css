@@ -2046,7 +2046,7 @@ img {
    FULL-SCREEN BACKGROUND — OPENING & DASHBOARD
 ========================================================= */
 
-/* Opening page */
+/* Opening page
 #dashboard {
     position: relative;
     width: 100%;
@@ -2058,9 +2058,9 @@ img {
     background-size: cover !important;
     background-repeat: no-repeat !important;
     background-attachment: fixed !important;
-}
+}*/
 
-/* Dashboard */
+/* Dashboard
 #menu.dashboard-page {
     position: relative;
     width: 100%;
@@ -2076,7 +2076,7 @@ img {
 
     background-color: #fbfaf6;
     overflow: visible !important;
-}
+}*/
 
 /* Keep dashboard content centered */
 #menu.dashboard-page .dashboard-shell {
