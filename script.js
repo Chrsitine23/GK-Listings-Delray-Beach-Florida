@@ -130,14 +130,9 @@ function openRiskModal() {
   modal.style.display = 'flex';
 }
 
+
 function acceptRisks() {
   const modal = document.getElementById('risk-modal');
-  const checkbox = document.getElementById('risk-agreement-checkbox');
-
-  if (!checkbox || !checkbox.checked) {
-    alert('Please check the box to confirm that you have read and agree to the statements.');
-    return;
-  }
 
   if (modal) {
     modal.style.display = 'none';
@@ -145,6 +140,7 @@ function acceptRisks() {
 
   showPage('menu');
 }
+
 
 
 // Copy text helper (for WiFi)
